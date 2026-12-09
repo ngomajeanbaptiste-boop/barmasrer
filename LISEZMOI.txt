@@ -1,0 +1,61 @@
+BarMaster Gabon - version 5 (SOBRAGA, journal / grand livre / balance, 100 % hors ligne)
+=======================================================================================
+
+NOUVEAUTÉS
+  - Catalogue SOBRAGA : Stocks & Achats > bouton jaune « Catalogue SOBRAGA ».
+    Cochez les boissons vendues, vérifiez les prix, « Ajouter à ma liste ».
+    Les prix proposés sont indicatifs (presse gabonaise 2024-2026) : mettez les
+    prix de votre dépôt. Filtre « SOBRAGA » à la caisse et dans l'inventaire.
+  - Comptabilité : 4 sous-onglets
+      États financiers | Journal | Grand livre | Balance
+    Les écritures SYSCOHADA sont passées automatiquement à chaque vente,
+    achat, charge, casse, règlement d'ardoise et clôture de caisse.
+    Choix de la période (ce mois, cette année, depuis l'ouverture),
+    impression et export « Excel » (fichier .csv dans Téléchargements).
+  - Hors ligne : plus aucun lien vers Internet (styles, icônes et graphiques
+    sont dans le fichier). L'appli s'ouvre et fonctionne sans réseau.
+    Seuls les envois WhatsApp ont besoin du réseau.
+
+Contenu du dossier (tout doit être mis en ligne ensemble) :
+  index.html, manifest.webmanifest, sw.js, icons/   la vraie application
+  demo/                                             la version test (données fictives)
+
+Le site est hébergé gratuitement par GitHub Pages (dépôt GitHub de l'appli).
+Deux adresses (le nom exact dépend du nom du dépôt) :
+  https://ngomajeanbaptiste-boop.github.io/NOM-DU-DEPOT/        -> BarMaster (vraie caisse)
+  https://ngomajeanbaptiste-boop.github.io/NOM-DU-DEPOT/demo/   -> BarMaster Démo (version test)
+Les deux ont leurs propres données : ce qui est fait dans la démo n'apparaît
+jamais dans la vraie caisse.
+
+1) METTRE EN LIGNE / METTRE À JOUR LE SITE
+   - Première fois : dépôt > Settings > Pages > "Deploy from a branch",
+     branche "main", dossier "/ (root)" > Save. Adresse visible après 1-2 min.
+   - Mise à jour : dépôt > Add file > Upload files, déposer les nouveaux
+     fichiers (ils remplacent les anciens) > Commit changes.
+   - Les données saisies sur la tablette sont conservées : la mise à jour
+     ne change que le programme.
+
+2) METTRE À JOUR LA TABLETTE
+   - Ouvrez BarMaster avec Internet, fermez-le complètement, rouvrez-le :
+     la nouvelle version s'affiche (au besoin, recommencez une fois).
+   - En bas du menu : « En ligne · prête pour le hors-ligne » confirme que
+     l'appli est enregistrée sur l'appareil.
+   - Faites de même avec BM Démo.
+   Première installation : ouvrez l'adresse dans Chrome, menu de l'appli ->
+   bouton jaune "Installer l'application" (ou menu ⋮ de Chrome).
+
+3) VERSION TEST
+   - Deux semaines d'activité fictive (boissons SOBRAGA), caisse du jour
+     ouverte : on peut vendre, encaisser, fermer la caisse, voir le journal.
+   - Le bandeau jaune "Recharger la démo" remet les données de départ.
+
+4) BON À SAVOIR
+   - Les données restent sur l'appareil, pas sur Internet.
+   - Ne désinstallez pas la vraie appli et ne videz pas les données du
+     navigateur : ventes, stocks et ardoises seraient effacés.
+   - Comptes utilisés : 571 caisse, 5521 Airtel Money, 5522 Moov Money,
+     411 clients, 311 stock, 601/6031 achats et variation de stock, 701 ventes,
+     605/618/622/661/658 charges, 101/104 capital et compte de l'exploitant.
+     Présentation à usage de gestion : faites valider par un comptable.
+   - Prochaine mise à jour : augmentez "barmaster-v5" dans sw.js
+     et "barmaster-demo-v2" dans demo/sw.js.
